@@ -1,0 +1,2 @@
+# Keep every byte as committed: the seal lists the SHA-256 of every file.
+* -text

@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this paper, please cite it as below."
+title: "Beyond Grothendieck II. The geometry of mathematical agency: the order of the possible and the price of decision"
+version: "1.0.0"
+date-released: "2026-12-20"
+doi: "10.5281/zenodo.25453332"
+license: CC-BY-4.0
+repository-code: "https://github.com/AlienMuse/beyond-grothendieck-II"
+authors:
+  - family-names: Liu
+    given-names: Vincent
+    orcid: "https://orcid.org/0009-0000-8718-222X"
+    affiliation: WiseMotif.ai
+keywords: [conservative extensions, point queries, residual orders, minimax depth, certificates, distinguishing words]
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25453332"
+    description: the paper
+preferred-citation:
+  type: article
+  title: "Beyond Grothendieck II. The geometry of mathematical agency: the order of the possible and the price of decision"
+  authors:
+    - family-names: Liu
+      given-names: Vincent
+      orcid: "https://orcid.org/0009-0000-8718-222X"
+      affiliation: WiseMotif.ai
+  year: 2026
+  doi: "10.5281/zenodo.25453332"
+  publisher:
+    name: Zenodo
